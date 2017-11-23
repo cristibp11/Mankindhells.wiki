@@ -19,10 +19,16 @@ Especificación de requisitos de Usuario:
 Proceso Unificado de Desarrollo: 
 [Proceso Unificado de Desarrollo](https://drive.google.com/open?id=1ptEs31bE8FDheCDPR9cx41e1UYZgrZOD)
 
-### DESCRIPCIÓN DE LOS CASOS DE USO
+### CASOS DE USO
+
+Diagrama de los Casos de Uso: 
+[Diagrama de CDU](https://drive.google.com/open?id=1LqQte3TOMTLEDMI2Lt5tJrIkdqY-E46v)
 
 Descripción de los casos de uso: 
 [Descripción de Casos de Uso](https://drive.google.com/open?id=1SoSrg_CIhSBQhS2BcpDyDtXHaoOrdSQa)
+
+Diagramas de Clases: 
+
 
 ### ESTIMACIÓN DEL PROYECTO
 
