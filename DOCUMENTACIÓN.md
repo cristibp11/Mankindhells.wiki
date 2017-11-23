@@ -34,3 +34,9 @@ Diagramas de Clases:
 
 Estimación del proyecto (coste, horas y fecha de entrega):
 [Estimación del proyecto](https://drive.google.com/open?id=1QEcMdYI1GMVBeX2bbk4gLqyqt60A21eP)
+
+### IMPUTACIÓN DE HORAS
+
+Imputación de horas en el proyecto: 
+
+Conclusión sobre la imputación de horas reales en el proyecto: 
