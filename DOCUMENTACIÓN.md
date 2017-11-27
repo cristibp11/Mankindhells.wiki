@@ -50,7 +50,7 @@ Diagramas de Clases:
 ### ESTIMACIÓN DEL PROYECTO
 
 Estimación del proyecto (coste, horas y fecha de entrega):
-[Estimación del proyecto](https://drive.google.com/open?id=1sbot_sp38A4dZt2nTobef6Pxe6Ve5h-8)
+[Estimación del proyecto](https://drive.google.com/open?id=1VKPvaumJeLce0BjYaET4lJ-Jdmb4Big2)
 
 ### IMPUTACIÓN DE HORAS
 
