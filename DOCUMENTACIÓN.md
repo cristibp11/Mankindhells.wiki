@@ -1,13 +1,30 @@
 ### ACTAS
 Actas oficiales de nuestras reuniones
 
-[Log 19.10](https://drive.google.com/open?id=1aqMAoPi64va_sbRakFwxsnp7M-FJUZlv)
+[Log 26.09](https://drive.google.com/open?id=1XGmi066TU9B3XjsHlemjXkjIUrEkSNKU)
 
-[Log 02.11](https://drive.google.com/open?id=187bNJpGQ_1JeNKJ2Glz2uKXLrAUgyUGV)
+[Log 29.09](https://drive.google.com/open?id=1pCTy146m63bA_EFc1EJ86mlSol2NZH5C)
 
-[Log 07.11](https://drive.google.com/open?id=14FA7Kall6705c3t0_S7AJSUTC_WshH94)
+[Log 03.10](https://drive.google.com/open?id=1T5QaNWcvFupibHptcJHlox0qLbJhs23h)
 
-[Log 09.11](https://drive.google.com/open?id=1ly9mmW4rh5xgJv-WmiOO1MOcSraCU0Uf)
+[Log 05.10](https://drive.google.com/open?id=1lKaBcGM2sRMfQ1KcNn5rIFof1PK_qyv0)
+
+[Log 11.10](https://drive.google.com/open?id=1E4DoAvrEJ-Gg_KsRN1SsCg9CeKmu_k6z)
+
+[Log 13.10](https://drive.google.com/open?id=19uN-OFOCDyrkzbQcIKXbToSKGP-0uTfz)
+
+[Log 14.10](https://drive.google.com/open?id=1Zo-amZ9iP5C99PqwBkHW-bouWGbGtJ48)
+
+[Log 16.10](https://drive.google.com/open?id=1c0uc1-sFi7AO208FFWbDS4vXrTK7dc2-)
+
+[Log 17.10](https://drive.google.com/open?id=1n6KO2slEf1eJwxfhRPRpzRqFgg8VOFuC)
+
+[Log 19.10](https://drive.google.com/open?id=1CdXZmebh9hqO_4aKO848tHhvdz7b3IwT)
+
+[Log 02.11](https://drive.google.com/open?id=1itus6m_ulmCY47peBXgzp68EfoF9170W)
+
+[Log 09.11](https://drive.google.com/open?id=1NofxBooX1w05gQomq7KBof9ncExxm6vJ)
+
 
 ### REQUISITOS
 
