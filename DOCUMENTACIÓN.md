@@ -22,7 +22,7 @@ Proceso Unificado de Desarrollo:
 ### CASOS DE USO
 
 Diagrama de los Casos de Uso: 
-[Diagrama de CDU](https://drive.google.com/open?id=1LqQte3TOMTLEDMI2Lt5tJrIkdqY-E46v)
+[Diagrama de Casos de Uso](https://drive.google.com/open?id=1WeIqFQAq7QbCCMsj0tannXVjBnbansU0)
 
 Descripción de los casos de uso: 
 [Descripción de Casos de Uso](https://drive.google.com/open?id=1SoSrg_CIhSBQhS2BcpDyDtXHaoOrdSQa)
