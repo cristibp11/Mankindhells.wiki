@@ -1,3 +1,5 @@
+# DOCUMENTACIÓN DEL PROYECTO LOLIFY
+
 ### ACTAS
 Actas oficiales de nuestras reuniones
 
@@ -24,6 +26,8 @@ Actas oficiales de nuestras reuniones
 [Log 02.11](https://drive.google.com/open?id=1itus6m_ulmCY47peBXgzp68EfoF9170W)
 
 [Log 09.11](https://drive.google.com/open?id=1NofxBooX1w05gQomq7KBof9ncExxm6vJ)
+
+[Log 14.11](https://drive.google.com/file/d/1GTdcRG74SMJQ0SIPnuvbJOd9YCLfx8Wg/view?usp=sharing)
 
 
 ### REQUISITOS
