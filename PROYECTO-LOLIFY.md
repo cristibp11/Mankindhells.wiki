@@ -31,6 +31,7 @@ Actas oficiales de nuestras reuniones
 
 [Log 18.11](https://drive.google.com/open?id=10gJuKxgewmPMSsRaXd80CN9yq3LCo2Of)
 
+[Log 21.11](https://drive.google.com/open?id=1XYgCXcD5Mh5wipCCdEw3XbIYPhZMEQME)
 
 ### REQUISITOS
 
