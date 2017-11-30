@@ -71,4 +71,4 @@ Vídeo para consultar cómo sería nuestra aplicación:
 
 [Prototipo Lolify usuario](https://drive.google.com/open?id=1H6ibWGilxAb4iHMljZckm2uufHW_sNGc) 
 
-[Prototipo Lolify Admin](https://drive.google.com/open?id=1MoXG4RMtXd3UyNdfqjWUs2iNWnX-j6mo)]
+[Prototipo Lolify Admin](https://drive.google.com/open?id=1MoXG4RMtXd3UyNdfqjWUs2iNWnX-j6mo)
