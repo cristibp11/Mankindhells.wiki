@@ -52,7 +52,7 @@ Descripción de los casos de uso:
 [Descripción de Casos de Uso](https://drive.google.com/open?id=1SoSrg_CIhSBQhS2BcpDyDtXHaoOrdSQa)
 
 Diagramas de Clases: 
-
+[Diagrama de Clases](https://drive.google.com/open?id=1S6_2FWOBd2TNETssrfHIpuRSidSz1pNY)
 
 ### ESTIMACIÓN DEL PROYECTO
 
