@@ -64,3 +64,9 @@ Estimación del proyecto (coste, horas y fecha de entrega):
 Imputación de horas en el proyecto: 
 
 Conclusión sobre la imputación de horas reales en el proyecto: 
+
+### MANUAL USUARIO
+
+Vídeo para consultar cómo sería nuestra aplicación: 
+
+[Prototipo Lolify](https://drive.google.com/open?id=1H6ibWGilxAb4iHMljZckm2uufHW_sNGc) 
