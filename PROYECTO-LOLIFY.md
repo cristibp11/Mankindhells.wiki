@@ -65,7 +65,11 @@ Estimación del proyecto (coste, horas y fecha de entrega):
 
 Imputación de horas en el proyecto: 
 
+[Imputacion de horas](https://drive.google.com/open?id=1vXMFuMoI1bY0HdDcs9n5WraYAkmYAvPI)
+
 Conclusión sobre la imputación de horas reales en el proyecto: 
+
+[Conclusion del proyecto](https://drive.google.com/open?id=1XcY2kHYwkETj7UFcI8AG9Upf2O2bjWjI)
 
 ### MANUAL USUARIO
 
