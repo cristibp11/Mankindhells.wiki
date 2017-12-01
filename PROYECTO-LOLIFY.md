@@ -64,6 +64,7 @@ Estimación del proyecto (coste, horas y fecha de entrega):
 ### GESTION DE LA CONFIGURACIÓN
 
 Documento con todo lo referente a la gestión de configuración: 
+[Gestión de la configuracion](https://drive.google.com/open?id=1hjqt8Phn2Ia0K-BofOgLR-3pHcSNSbNk)
 
 ### IMPUTACIÓN DE HORAS
 
