@@ -61,15 +61,17 @@ Diagramas de Clases:
 Estimación del proyecto (coste, horas y fecha de entrega):
 [Estimación del proyecto](https://drive.google.com/open?id=1VKPvaumJeLce0BjYaET4lJ-Jdmb4Big2)
 
+### GESTION DE LA CONFIGURACIÓN
+
+Documento con todo lo referente a la gestión de configuración: 
+
 ### IMPUTACIÓN DE HORAS
 
 Imputación de horas en el proyecto: 
-
-[Imputacion de horas](https://drive.google.com/open?id=1vXMFuMoI1bY0HdDcs9n5WraYAkmYAvPI)
+[Imputacion de horas](https://drive.google.com/open?id=1skwAnQqSU9Zldj47y4P-ai_ziWX3r8P0)
 
 Conclusión sobre la imputación de horas reales en el proyecto: 
-
-[Conclusion del proyecto](https://drive.google.com/open?id=1XcY2kHYwkETj7UFcI8AG9Upf2O2bjWjI)
+[Conclusion del proyecto](https://drive.google.com/open?id=1ULKPURs69lghCFBF5XbbOy3Ydu5Ny9xg)
 
 ### MANUAL USUARIO
 
