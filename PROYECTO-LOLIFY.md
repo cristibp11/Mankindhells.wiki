@@ -33,6 +33,8 @@ Actas oficiales de nuestras reuniones
 
 [Log 21.11](https://drive.google.com/open?id=1XYgCXcD5Mh5wipCCdEw3XbIYPhZMEQME)
 
+[Log 28.11](https://drive.google.com/open?id=1dO19QgbcJd49RthowkWdw5o0QMIXGYhn)
+
 ### REQUISITOS
 
 Especificación de requisitos de Usuario: 
