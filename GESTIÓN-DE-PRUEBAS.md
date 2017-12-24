@@ -8,7 +8,7 @@ Se ha procedido a realizar un plan de pruebas en el que se han seleccionado caso
 * Definición de casos de pruebas (fichero adjunto): 
 [Casos de prueba](https://drive.google.com/open?id=1oF8c3z9P9btB4rGfzOz_iRoklp3ZvHFc)
 * Resultados de Surefire: 
-[Surefire Reports](https://drive.google.com/open?id=1JkKKb19aHrAWNK1N05boWJsspkgtWbDU)
+[Surefire Reports](https://htmlpreview.github.io/?https://github.com/cristibp11/Mankindhells/blob/AFMantenimiento/site/surefire-report.html)
 * Resultados de JaCoCo:
 [JaCoCo](https://drive.google.com/open?id=1oN5enxIhtV255b5PHEokGiLtwPf94h42)
 
