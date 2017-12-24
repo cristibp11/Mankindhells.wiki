@@ -4,7 +4,7 @@
 Se ha procedido a realizar un plan de pruebas en el que se han seleccionado casos de prueba para después implementar los test que nos permitan detectar fallos y errores en nuestra aplicación e intentar corregirlos
 
 * Documentación del plan de pruebas: 
-[Plan de pruebas](https://drive.google.com/open?id=1x7pdSsvEEmCFUck59FXm0BSuaOOhnp1a)
+[Plan de pruebas](https://drive.google.com/open?id=1zignhCTxHNEKofijC4i5Ifaak32AYEWB)
 * Definición de casos de pruebas (fichero adjunto): 
 [Casos de prueba](https://drive.google.com/open?id=1oF8c3z9P9btB4rGfzOz_iRoklp3ZvHFc)
 * Resultados de Surefire: 
