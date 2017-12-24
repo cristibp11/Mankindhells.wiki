@@ -1,4 +1,4 @@
-### BIENVENIDO A LA WIKI OFICIAL DE MANKINDHELLS
+### _BIENVENIDO A LA WIKI OFICIAL DE MANKINDHELLS_
 
 Bienvenido a la wiki del proyecto Lolify. En esta sección podrás encontrar información 
 acerca de todo lo relacionado con el proyecto que la empresa Mankindhells se encuentra 
