@@ -10,7 +10,6 @@ Se ha llevado a cabo una definición de un plan de mantenimiento y se llevará a
     Informe: [Plan de mantenimiento]()
 
 * Informe del plan de mantenimiento realizado: contiene un resumen de la ejecución de las tareas del plan de mantenimiento que se han ejecutado, un análisis del sistemas tras ejecutar el plan obtenido de los fichero pmd.html y findbug.html; así como un análisis de la mejora de calidad tras aplicar el plan
-[Plan de mantenimiento realizado]()
 
     Fichero pmd: [pmd.html]()
     
