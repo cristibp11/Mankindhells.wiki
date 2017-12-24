@@ -5,7 +5,7 @@ Se ha llevado a cabo una definición de un plan de mantenimiento y se llevará a
 
     Fichero pmd y findbug: [pmd.html y findbug.html](https://drive.google.com/open?id=1SNfEF6knoBBs_AfUGe4IvcvETDvNG0Sh)
 
-    Informe: [Plan de mantenimiento]()
+    Informe: [Plan de mantenimiento](https://drive.google.com/open?id=13szSaYYKlFwaqkm9p7X_6hx_ZbXTEJeM)
 
 * Informe del plan de mantenimiento realizado: contiene un resumen de la ejecución de las tareas del plan de mantenimiento que se han ejecutado, un análisis del sistemas tras ejecutar el plan obtenido de los fichero pmd.html y findbug.html; así como un análisis de la mejora de calidad tras aplicar el plan
 
