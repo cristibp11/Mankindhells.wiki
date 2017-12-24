@@ -8,9 +8,9 @@ Se ha procedido a realizar un plan de pruebas en el que se han seleccionado caso
 * Definición de casos de pruebas (fichero adjunto): 
 [Casos de prueba](https://drive.google.com/open?id=1oF8c3z9P9btB4rGfzOz_iRoklp3ZvHFc)
 * Resultados de Surefire: 
-[Surefire Reports](http://htmlpreview.github.io/?https://drive.google.com/open?id=1JkKKb19aHrAWNK1N05boWJsspkgtWbDU)
+[Surefire Reports](https://drive.google.com/open?id=1JkKKb19aHrAWNK1N05boWJsspkgtWbDU)
 * Resultados de JaCoCo:
-[JaCoCo](http://htmlpreview.github.io/?https://drive.google.com/open?id=1oN5enxIhtV255b5PHEokGiLtwPf94h42)
+[JaCoCo](https://drive.google.com/open?id=1oN5enxIhtV255b5PHEokGiLtwPf94h42)
 
 
 Tal y como indicamos en la documentación, en la rama [Testing_prueba](https://github.com/cristibp11/Mankindhells/tree/testing_prueba) podemos encontrar la aplicación antes de ser sometida a test en la cual pudimos detectar diferentes fallos y en la rama [testing](https://github.com/cristibp11/Mankindhells/tree/testing)  encontramos la aplicación ya con los fallos detectados y corregidos. 
