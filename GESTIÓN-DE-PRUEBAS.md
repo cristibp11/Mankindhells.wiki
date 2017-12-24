@@ -10,7 +10,7 @@ Se ha procedido a realizar un plan de pruebas en el que se han seleccionado caso
 * Resultados de Surefire: 
 [Surefire Reports](https://htmlpreview.github.io/?https://github.com/cristibp11/Mankindhells/blob/AFMantenimiento/site/surefire-report.html)
 * Resultados de JaCoCo:
-[JaCoCo](https://drive.google.com/open?id=1oN5enxIhtV255b5PHEokGiLtwPf94h42)
+[JaCoCo](https://htmlpreview.github.io/?https://github.com/cristibp11/Mankindhells/blob/AFMantenimiento/site/jacoco/index.html)
 
 
 Tal y como indicamos en la documentación, en la rama [Testing_prueba](https://github.com/cristibp11/Mankindhells/tree/testing_prueba) podemos encontrar la aplicación antes de ser sometida a test en la cual pudimos detectar diferentes fallos y en la rama [testing](https://github.com/cristibp11/Mankindhells/tree/testing)  encontramos la aplicación ya con los fallos detectados y corregidos. 
