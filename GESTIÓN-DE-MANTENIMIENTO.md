@@ -3,9 +3,7 @@ Se ha llevado a cabo una definición de un plan de mantenimiento y se llevará a
 
 * Informe del plan de mantenimiento: contiene un análisis de los resultados ofrecidos por los ficheros pmd.html y findbug.html; así como la definición del plan de mantenimiento de acuerdo a estos ficheros
 
-    Fichero pmd: [pmd.html]()
-
-    Fichero findbug: [findbus.html]()
+    Fichero pmd y findbug: [pmd.html y findbug.html](https://drive.google.com/drive/folders/1_BKgKxhRooXDVZ2ENlvryB_PdP87jxh1)
 
     Informe: [Plan de mantenimiento]()
 
