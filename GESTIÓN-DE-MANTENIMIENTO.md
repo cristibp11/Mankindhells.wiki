@@ -1,1 +1,8 @@
 ### DEFINICIÓN DE PLAN DE MANTENIMIENTO
+Se ha llevado a cabo una definición de un plan de mantenimiento y se llevará a cabo su implementación. Para su realización se han tenido en cuenta los informes generados con una serie de herramientas que nos permiten definir los cambios correctivos o preventivos que se podrán llevar a cabo. 
+
+* Informe del plan de mantenimiento: contiene un análisis de los resultados ofrecidos por los ficheros pmd.html y findbug.html; así como la definición del plan de mantenimiento de acuerdo a estos ficheros
+[Plan de mantenimiento]()
+
+* Informe del plan de mantenimiento realizado: contiene un resumen de la ejecución de las tareas del plan de mantenimiento que se han ejecutado, un análisis del sistemas tras ejecutar el plan obtenido de los fichero pmd.html y findbug.html; así como un análisis de la mejora de calidad tras aplicar el plan
+[Plan de mantenimiento realizado]()
